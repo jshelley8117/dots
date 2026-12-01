@@ -7,7 +7,7 @@ alias gogu="go get -u ./..."
 # -- Git Aliases --
 alias gitpl="git pull"
 alias gitft="git fetch origin"
-alias gitlo = "git log --oneline --graph --decorate --all"
+alias gitlo="git log --oneline --graph --decorate --exclude='refs/agents/*' --all"
 alias gitsw="git switch"
 alias gitch="git checkout -b"
 alias gitadm="git commit -am"
